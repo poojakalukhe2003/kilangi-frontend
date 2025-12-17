@@ -8,8 +8,8 @@ The goal was to recreate the provided desktop and mobile designs as accurately a
 
 🔗 Live Demo
 
-👉 Live Site: https://your-live-link.netlify.app
-👉 GitHub Repo: https://github.com/your-username/kilangi-frontend
+👉 Live Site: https://kilangi-frontend.netlify.app
+👉 GitHub Repo: https://github.com/poojakalukhe2003/kilangi-frontend
 
 
 ---
@@ -124,7 +124,7 @@ All interactions are written in vanilla JavaScript with defensive checks.
 
 1. Clone the repository
 
-git clone https://github.com/your-username/kilangi-frontend.git
+git clone https://github.com/poojakalukhe2003/kilangi-frontend.git
 
 
 2. Open index.html in your browser
