@@ -1,0 +1,308 @@
+/* =====================================================
+   GLOBAL RESPONSIVE FIXES
+===================================================== */
+@media (max-width: 1200px) {
+  .explore-container,
+  .recently-container,
+  .gifts-container,
+  .ethos-container,
+  .future-container,
+  .testimonials-container,
+  .footer-container {
+    padding: 0 24px;
+  }
+}
+
+/* =====================================================
+   HEADER + NAV RESPONSIVE
+===================================================== */
+@media (max-width: 1024px) {
+  .header-top {
+    grid-template-columns: 1fr auto;
+    row-gap: 12px;
+    height: auto;
+  }
+
+  .search-wrapper {
+    width: 100%;
+  }
+
+  .header-actions {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-nav {
+    flex-wrap: wrap;
+    height: auto;
+    gap: 18px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .top-socials {
+    display: none;
+  }
+
+  .header-top {
+    padding: 16px;
+  }
+}
+
+/* =====================================================
+   HERO SECTION RESPONSIVE
+===================================================== */
+@media (max-width: 1024px) {
+  .hero-wrapper {
+    height: 480px;
+  }
+
+  .hero-overlay h1 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-wrapper {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .hero-left,
+  .hero-right {
+    height: 420px;
+  }
+
+  .hero-overlay {
+    left: 24px;
+    bottom: 32px;
+  }
+
+  .hero-features {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 16px;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-left,
+  .hero-right {
+    height: 340px;
+  }
+
+  .hero-overlay h1 {
+    font-size: 26px;
+  }
+
+  .hero-overlay p {
+    font-size: 14px;
+  }
+}
+
+/* =====================================================
+   EXPLORE BESTSELLER RESPONSIVE
+===================================================== */
+@media (max-width: 1024px) {
+  .explore-grid {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .explore-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .explore-tabs {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .explore-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =====================================================
+   RECENTLY VIEWED RESPONSIVE
+===================================================== */
+@media (max-width: 1024px) {
+  .recently-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .recently-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =====================================================
+   MAKE IT EXTRA SPECIAL RESPONSIVE
+===================================================== */
+@media (max-width: 1024px) {
+  .special-grid-top {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .special-small-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =====================================================
+   FULL WIDTH PROMO BANNERS RESPONSIVE
+===================================================== */
+@media (max-width: 768px) {
+  .promo-row {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-img-card {
+    height: 360px;
+  }
+}
+
+@media (max-width: 480px) {
+  .promo-img-card {
+    height: 300px;
+  }
+
+  .promo-overlay {
+    left: 16px;
+    bottom: 20px;
+  }
+
+  .promo-overlay h3 {
+    font-size: 22px;
+  }
+}
+
+/* =====================================================
+   EXPLORE COLLECTION RESPONSIVE
+===================================================== */
+@media (max-width: 1024px) {
+  .collection-row {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .collection-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .collection-row {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 16px;
+  }
+
+  .collection-item img {
+    height: 180px;
+  }
+}
+
+/* =====================================================
+   GIFTS SECTION RESPONSIVE
+===================================================== */
+@media (max-width: 1024px) {
+  .gifts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .gifts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =====================================================
+   OUR ETHOS RESPONSIVE
+===================================================== */
+@media (max-width: 768px) {
+  .ethos-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .ethos-content {
+    max-width: 100%;
+  }
+}
+
+/* =====================================================
+   FUTURE SECTION RESPONSIVE
+===================================================== */
+@media (max-width: 768px) {
+  .future-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .future-icons {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .future-icons {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =====================================================
+   TESTIMONIALS RESPONSIVE
+===================================================== */
+@media (max-width: 1024px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =====================================================
+   INFO STRIP RESPONSIVE
+===================================================== */
+@media (max-width: 768px) {
+  .info-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+/* =====================================================
+   FOOTER RESPONSIVE
+===================================================== */
+@media (max-width: 1024px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-links ul {
+    text-align: center;
+  }
+}
